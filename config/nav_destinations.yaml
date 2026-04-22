@@ -1,0 +1,27 @@
+map_id: floor10
+frame_id: map
+destinations:
+  - id: arrival
+    name: Arrival
+    aliases:
+      - entrance
+      - start
+      - lobby
+      - arrival
+    pose:
+      x: 0.185
+      y: 0.679
+      yaw_deg: -125.1
+
+  - id: visitor_destination
+    name: Visitor Destination
+    aliases:
+      - destination
+      - visitor destination
+      - meeting point
+      - guide point
+    pose:
+      x: 3.574
+      y: -6.894
+      yaw_deg: -83.0
+

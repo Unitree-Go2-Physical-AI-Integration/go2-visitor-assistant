@@ -1,0 +1,12 @@
+# Assistant runtime dependencies (Python 3.11 recommended)
+PyYAML>=6.0
+roslibpy>=1.5.0
+openai>=1.30.0
+langchain>=0.3.0
+langchain-core>=0.3.0
+langchain-openai>=0.2.0
+langgraph>=0.2.0
+langgraph-prebuilt>=0.1.0
+websockets>=12.0
+sounddevice>=0.4.6
+opencv-python-headless>=4.9.0

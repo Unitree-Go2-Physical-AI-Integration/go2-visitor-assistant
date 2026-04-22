@@ -1,0 +1,90 @@
+arrival_destination_id: "arrival"
+
+visitors:
+  - person_id: anoshan
+    display_name: Anoshan
+    host_name: Jeewantha
+    destination_id: visitor_destination
+    aliases: [anoshan]
+    confirmation_hint: "Jeewantha is your host"
+
+  - person_id: gihansa
+    display_name: Gihansa
+    host_name: Sahas
+    destination_id: visitor_destination
+    aliases: [gihansa]
+    confirmation_hint: "Sahas is your host"
+
+  - person_id: jeewantha
+    display_name: Jeewantha
+    host_name: Lakmina
+    destination_id: visitor_destination
+    aliases: [jeewantha]
+    confirmation_hint: "Lakmina is your host"
+
+  - person_id: lakmina
+    display_name: Lakmina
+    host_name: Malith
+    destination_id: visitor_destination
+    aliases: [lakmina]
+    confirmation_hint: "Malith is your host"
+
+  - person_id: malith
+    display_name: Malith
+    host_name: Nadheesh
+    destination_id: visitor_destination
+    aliases: [malith]
+    confirmation_hint: "Nadheesh is your host"
+
+  - person_id: nadheesh
+    display_name: Nadheesh
+    host_name: Sathsarani
+    destination_id: visitor_destination
+    aliases: [nadheesh]
+    confirmation_hint: "Sathsarani is your host"
+
+  - person_id: sahas
+    display_name: Sahas
+    host_name: Jeewantha
+    destination_id: visitor_destination
+    aliases: [sahas]
+    confirmation_hint: "Jeewantha is your host"
+
+  - person_id: sathsarani
+    display_name: Sathsarani
+    host_name: Lakmina
+    destination_id: visitor_destination
+    aliases: [sathsarani]
+    confirmation_hint: "Lakmina is your host"
+
+  - person_id: srinath
+    display_name: Srinath
+    host_name: Jeewantha
+    destination_id: visitor_destination
+    aliases: [srinath]
+    confirmation_hint: "Jeewantha is your host"
+
+hosts:
+  - host_name: Jeewantha
+    destination_id: visitor_destination
+    aliases: [jeewantha]
+
+  - host_name: Sahas
+    destination_id: visitor_destination
+    aliases: [sahas]
+
+  - host_name: Lakmina
+    destination_id: visitor_destination
+    aliases: [lakmina]
+
+  - host_name: Malith
+    destination_id: visitor_destination
+    aliases: [malith]
+
+  - host_name: Nadheesh
+    destination_id: visitor_destination
+    aliases: [nadheesh]
+
+  - host_name: Sathsarani
+    destination_id: visitor_destination
+    aliases: [sathsarani]
