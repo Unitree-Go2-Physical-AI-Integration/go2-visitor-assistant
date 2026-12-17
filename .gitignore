@@ -30,3 +30,6 @@ data/enrolled_images/*/*
 
 # Logs
 *.log
+
+# Downloaded model weights
+/yolov8n.pt
