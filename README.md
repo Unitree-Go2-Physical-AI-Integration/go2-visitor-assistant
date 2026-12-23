@@ -203,4 +203,4 @@ Built by Sahas Eashan during the Robotics Engineering internship at WSO2 (now Ch
 
 ## License
 
-YOLOv8 weights are distributed by Ultralytics under AGPL-3.0, and the InsightFace `buffalo_l` models carry their own non-commercial terms.
+Apache-2.0, see [LICENSE](LICENSE). YOLOv8 weights are distributed by Ultralytics under AGPL-3.0, and the InsightFace `buffalo_l` models carry their own non-commercial terms.
